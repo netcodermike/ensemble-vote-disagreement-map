@@ -1,0 +1,19 @@
+{
+  "models": {
+    "Oak": [
+      "cat",
+      "cat",
+      "bird"
+    ],
+    "Pine": [
+      "cat",
+      "dog",
+      "bird"
+    ],
+    "Ash": [
+      "dog",
+      "bird",
+      "bird"
+    ]
+  }
+}

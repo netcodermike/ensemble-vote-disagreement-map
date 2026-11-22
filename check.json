@@ -1,0 +1,35 @@
+{
+  "command": [
+    "{python}",
+    "app.py"
+  ],
+  "expected": {
+    "cases": 3,
+    "no_majority": [
+      2
+    ],
+    "pairs": [
+      {
+        "models": [
+          "Oak",
+          "Pine"
+        ],
+        "different": 1
+      },
+      {
+        "models": [
+          "Oak",
+          "Ash"
+        ],
+        "different": 2
+      },
+      {
+        "models": [
+          "Pine",
+          "Ash"
+        ],
+        "different": 2
+      }
+    ]
+  }
+}
